@@ -1,0 +1,20 @@
+{
+  "name": "panflute",
+  "package": "panflute",
+  "version": "1.0.0",
+  "title": "مكتبة panflute — مكتبة panflute للغة APL للغة APL",
+  "description": "مكتبة panflute للغة APL. كلمات عربية للغة APL تلف حزمة panflute.",
+  "entry": "panflute_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "panflute"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "panflute"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-panflute"
+}
