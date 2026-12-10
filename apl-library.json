@@ -3,7 +3,7 @@
  "package": "panflute",
  "version": "1.0.0",
  "title": "مكتبة panflute للغة APL",
- "description": "مكتبة panflute للغة APL. كلمات عربية للغة APL تلف حزمة panflute.",
+ "description": "كتابة مرشّحات Pandoc بأسماء عربية: العناصر والبيانات الوصفية والقراءة.",
  "entry": "panflute_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
